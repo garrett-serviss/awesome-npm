@@ -90,6 +90,7 @@
 - [verdaccio](https://github.com/verdaccio/verdaccio) - Lightweight private npm proxy registry.
 - [cloudsmith](https://cloudsmith.io/l/npm-registry/) - A fully managed package management SaaS with support for public and private npm registries (and many others).
 - [RepoFlow](https://www.repoflow.io) - A simple and easy-to-use package management platform, available for both cloud and self-hosted deployments.
+- [Depot Packages](https://depot.dev/docs/packages/npm) - Managed registry for private packages and cached npm dependencies, for npm, pnpm, Yarn and Bun.
 
 ### Other
 
